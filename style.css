@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Esto se saco de google fonts y se pega y cambia el weight y la primera linea*/
+.bitcount-grid-double-uno {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: #2b5678;
+}
+
+
+
+.caja{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 400px;
+    background: #b83434;
+    font-size: 30px;
+    
+}
+
+
+/*Esto se saco de google fonts y se pega y cambia el weight y la primera linea*/
+.playwrite-ie-200{
+  font-family: "Playwrite IE", cursive;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+/*cada ves que se pone una nueva letra le debe ajustar tamaño y todo lo que sale aca */
+
+.navbar{
+    display: flex;
+    font-size: 30px;
+    justify-content: space-between; /*Esto sirve para separar las letras*/
+    height: 100px;
+    background: #6690b1;   
+}
+
+.logo{
+    
+    font-size: 60px;
+    align-items: center; /*para centrar items*/
+    width: 10px;
+    height: 100%;
+    color: aqua;
+}
+
+.servicio{
+    font-size: 60px;
+    align-items: center;
+    width: 10px;
+    height: 100%;
+    color: aqua;
+}
+
+.navalinks a{
+    text-decoration: none;
+    color: white;
+    padding-right: 10px;
+}
+.navalinks a:hover{
+    color: #b83434;
+    transition: 0.5s;
+}
